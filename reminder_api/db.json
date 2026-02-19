@@ -1,0 +1,64 @@
+{
+    "reminders": [
+        {
+            "id": 1,
+            "title": "Buy groceries",
+            "description": "Milk, Bread, Eggs, and Fruits",
+            "dueDate": "2024-07-01T10:00:00Z"
+        },
+        {
+            "id": 2,
+            "title": "Doctor's appointment",
+            "description": "Annual check-up with Dr. Smith",
+            "dueDate": "2024-07-02T15:30:00Z"
+        },
+        {
+            "id": 3,
+            "title": "Meeting with team",
+            "description": "Project update meeting with the team",
+            "dueDate": "2024-07-03T09:00:00Z"
+        },
+        {
+            "id": 4,
+            "title": "Call mom",
+            "description": "Catch up with mom over the phone",
+            "dueDate": "2024-07-04T20:00:00Z"
+        },
+        {
+            "id": 5,
+            "title": "Pay bills",
+            "description": "Electricity and Internet bills due",
+            "dueDate": "2024-07-05T12:00:00Z"
+        },
+        {
+            "id": 6,
+            "title": "Workout",
+            "description": "Go to the gym for a workout session",
+            "dueDate": "2024-07-06T18:00:00Z"
+        },
+        {
+            "id": 7,
+            "title": "Read a book",
+            "description": "Finish reading the current book",
+            "dueDate": "2024-07-07T21:00:00Z"
+        },
+        {
+            "id": 8,
+            "title": "Plan weekend trip",
+            "description": "Research and plan for the weekend getaway",
+            "dueDate": "2024-07-08T14:00:00Z"
+        },
+        {
+            "id": 9,
+            "title": "Clean the house",
+            "description": "Do a thorough cleaning of the house",
+            "dueDate": "2024-07-09T10:00:00Z"
+        },
+        {
+            "id": 10,
+            "title": "Finish work project",
+            "description": "Complete the work project by the deadline",
+            "dueDate": "2024-07-10T17:00:00Z"
+        }
+    ]
+}
